@@ -1,0 +1,17 @@
+{
+ "name": "sslb_self_emd",
+ "group": "SSL_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, probe above random-init",
+ "metric": "seg-probe val mIoU (19 classes)",
+ "value": 0.1899,
+ "chance": 0.1503,
+ "first10_loss": 0.33445,
+ "last10_loss": 0.13431,
+ "gpu_h": 0.041,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-31 13:31",
+ "notes": "Self-EMD (Liu et al. 2020): BYOL on the spatial feature sets (no pooling) with an earth mover's distance between the two views' cells (Sinkhorn, eps 0.05, 30 iterations, uniform marginals); pre-training 4000 steps x 32; probe 1500 steps, 5027 train / 2981 val frames; seed 777"
+}
